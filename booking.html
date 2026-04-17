@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Booking</title>
+
+    <style>
+        body { font-family: Arial; margin: 0; background: #f4f4f4; }
+        header, footer { background: #333; color: white; text-align: center; padding: 20px; }
+        nav { background: #555; text-align: center; padding: 10px; }
+        nav a { color: white; margin: 15px; text-decoration: none; }
+        .container { padding: 20px; }
+        form { background: white; padding: 20px; border-radius: 5px; }
+        input, select, button { width: 100%; padding: 10px; margin: 10px 0; }
+        button { background: green; color: white; border: none; }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Book Your Room</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="rooms.html">Rooms</a>
+    <a href="booking.html">Booking</a>
+</nav>
+
+<div class="container">
+
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Email" required>
+
+        <select>
+            <option>Select Room</option>
+            <option>Single Room</option>
+            <option>Double Room</option>
+            <option>Deluxe Room</option>
+        </select>
+
+        <input type="date" required>
+        <input type="date" required>
+
+        <button type="submit">Book Now</button>
+    </form>
+
+</div>
+
+<footer>
+    <p>© 2026 Hotel Booking</p>
+</footer>
+
+</body>
+</html>
